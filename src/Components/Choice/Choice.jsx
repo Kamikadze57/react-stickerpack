@@ -3,7 +3,7 @@ import { Component } from "react";
 class Choiсe extends Component {
   render() {
     return <>
-    <p>{this.props.info}</p></>;
+    <p className="choice__text">{this.props.info}</p></>;
   }
 }
 

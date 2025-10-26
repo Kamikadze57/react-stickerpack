@@ -7,10 +7,9 @@ class StickerList extends Component {
     stickers: stickers,
   };
   render() {
-    // console.log(stickers);
     return (
       <>
-        <ul onClick={this.props.method}>
+        <ul className="sticker__list" onClick={this.props.method}>
           {stickers.map((sticker) => {
             return <StickerItem sticker={sticker} key={sticker.label} />;
           })}
