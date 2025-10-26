@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import { Component } from "react";
+import Choiсe from "./Components/Choice/Choice";
+import StickerList from "./Components/StickerList/StickerList";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+class App extends Component {
+  state = {
+    chosenElement: null,
+  };
+  choseElement = (event) => {
+    const item = event.target.closest("li");
+    this.setState({ chosenElement: item.dataset.info }, () => {
+      console.log(this.state.chosenElement);
+    });
+  };
+  render() {
+    return (
+      <div className="app">
+        <Choiсe info={this.state.chosenElement} />
+        <StickerList method={this.choseElement} />
+      </div>
+    );
+  }
 }
 
 export default App;
