@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-stickerpack/static/css/main.c73c42e9.css",
+    "main.js": "/react-stickerpack/static/js/main.e56ff5e6.js",
+    "index.html": "/react-stickerpack/index.html",
+    "main.c73c42e9.css.map": "/react-stickerpack/static/css/main.c73c42e9.css.map",
+    "main.e56ff5e6.js.map": "/react-stickerpack/static/js/main.e56ff5e6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c73c42e9.css",
+    "static/js/main.e56ff5e6.js"
+  ]
+}
